@@ -1,4 +1,4 @@
-On every request in _AuthHttpModule_ handler OnAuthenticateRequest is invoked, which create _IAuthentication_ instance and initialize _HttpContext_ property there.
+On every request in _AuthHttpModule_ handler _OnAuthenticateRequest_ is invoked, which create _IAuthentication_ instance and initialize _HttpContext_ property there.
 
 **Login:**
 1. Fill email and password fields
