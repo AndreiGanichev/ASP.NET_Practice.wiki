@@ -9,6 +9,7 @@ r _OnAuthenticateRequest_ is invoked, which create _IAuthentication_ instance an
 
 **Logout:** delete from response cookie with credentials -> delete cookie on client side.
 
-System.Security.Principal.**IIdentity** object represents the user on whose behalf the code is running.
-System.Security.Principal.**IPrincipal** object represents the security context of the user on whose behalf the code is running, including that user's identity (IIdentity) and any roles to which they belong.
+_System.Security.Principal.**IIdentity**_ object represents the user on whose behalf the code is running.
+
+_System.Security.Principal.**IPrincipal**_ object represents the security context of the user on whose behalf the code is running, including that user's identity (IIdentity) and any roles to which they belong.
 
