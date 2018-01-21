@@ -1,3 +1,5 @@
+![CustomAuthentication diagram](https://yadi.sk/d/jktyVG4o3Rdowp)
+
 On every request in _AuthHttpModule_ handler _OnAuthenticateRequest_ is invoked, which create _IAuthentication_ instance and initialize _HttpContext_ property there.
 
 **Login:**
