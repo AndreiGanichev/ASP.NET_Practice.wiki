@@ -12,6 +12,9 @@ r _OnAuthenticateRequest_ is invoked, which create _IAuthentication_ instance an
 **Logout:** delete from response cookie with credentials -> delete cookie on client side.
 
 ***
+MSDN says:
+
+_System.Web.Security.**FormsAuthenticationTicket**_ is used to create an object that represents the authentication ticket that is used by forms authentication to identify an authenticated user. 
 
 _System.Security.Principal.**IIdentity**_ object represents the user on whose behalf the code is running.
 
