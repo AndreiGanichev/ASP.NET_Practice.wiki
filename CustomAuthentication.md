@@ -1,6 +1,6 @@
-![](https://s-cdn.sportbox.ru/images/styles/upload/fp_fotos/50/a7/340d5911c3514060094bc6d02932bdef59f814474eb0b879358197.jpg)
-
-On every request in _AuthHttpModule_ handler _OnAuthenticateRequest_ is invoked, which create _IAuthentication_ instance and initialize _HttpContext_ property there.
+![](https://yadi.sk/d/jktyVG4o3Rdowp)
+On every request in _AuthHttpModule_ handle
+r _OnAuthenticateRequest_ is invoked, which create _IAuthentication_ instance and initialize _HttpContext_ property there.
 
 **Login:**
 1. Fill email and password fields
